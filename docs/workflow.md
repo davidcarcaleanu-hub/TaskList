@@ -13,4 +13,9 @@ pull request or making a release.
 
 ## Releases
 
-TODO: how a version is released or deployed, if the project has that step.
+GitHub Pages is deployed on pushes to `main` or by manually running the
+deployment workflow in GitHub Actions. The workflow installs dependencies
+using the committed Yarn lockfile, builds the app and publishes `dist/`.
+Generated files in `dist/` are not committed.
+
+The GitHub Pages publishing source must be set to GitHub Actions.
